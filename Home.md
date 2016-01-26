@@ -57,9 +57,9 @@ Conan är ute på äventyr i Himalaya när han hör en gammal legend av lokalbef
 ### CRAP
 
 
-Vi använder färger som komplementerar varandra och skapar kontrast mellan menyer och bakgrund och innehållet. Vi repeterar samma färgschema och design över hela sidan. Innehållet är centrerat och följer vissa linjer. Knappar som är relevanta till varandra hålls nära varandra.
+Vi ska använda färger som komplementerar varandra och skapar kontrast mellan menyer och bakgrund och innehållet. Vi ska repetera samma färgschema och design över hela sidan. Innehållet ska vara centrerat och följer vissa linjer. Knappar som är relevanta till varandra ska hållas nära varandra.
 
 
 ### Rule of thirds
 
-Innehållet ligger centrerat efter rule of thirds.
+Innehållet ska ligga centrerat efter rule of thirds.
