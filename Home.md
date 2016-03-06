@@ -67,3 +67,4 @@ Innehållet ska ligga centrerat i den mittersta tredjedelen av sidan. Det finns 
 
 ## Slututvärdering
 
+Projektet flöt på bra. Vi var båda klara på vad det var för sida vi gjorde från början vilket gjorde att vi snabbt kunde få fram personas och scenarios. Vi gjorde flera olika mockups som vi diskuterade kring för att få fram önskvärt resultat. När vi sedan var klara med mockups så satte vi igång med sidan som vi nu är klara med. Sidan blev bra. Den använder olika passande bildformat, text, knappar, formulär och har lite JavaScript i sig också för navigationen på sidan.
