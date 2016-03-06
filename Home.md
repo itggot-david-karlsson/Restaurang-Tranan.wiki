@@ -62,7 +62,8 @@ Vi ska använda färger som komplementerar varandra och skapar kontrast mellan m
 
 ### Rule of thirds
 
-Innehållet ska ligga centrerat i den mittersta tredjedelen av sidan.
+Innehållet ska ligga centrerat i den mittersta tredjedelen av sidan. Det finns ingen "cluster" på sidan som stör vår koncentration på innehållet i mitten. 
+
 
 ## Slututvärdering
 
