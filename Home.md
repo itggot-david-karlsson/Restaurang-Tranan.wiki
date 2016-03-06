@@ -51,9 +51,14 @@ Gunilla som nyss druckit sitt kaffe på pensionatet startar datorn. Idag går de
 Conan är ute på äventyr i Himalaya när han hör en gammal legend av lokalbefolkningen. Legenden lyder att det ska finnas en legendarisk restaurang på Domedagsberget i Åmål. Rasande över att restaurangen inte finns i telefonkatalogen letar han upp dess internetsida och vill endast få reda på adressen. En sann äventyrare som han är bestämmer han sig för att bli den första som ska inte ska beställa pizzan utan ska åka upp till Domedags berget personligen. 
 
 
-## Mockup
+## Mockups
 
 ![](https://github.com/itggot-david-karlsson/Restaurang-Tranan/blob/master/img/Mockups/IMG_20160126_133419.jpg)
+![](https://github.com/itggot-david-karlsson/Restaurang-Tranan/blob/master/img/Mockups/IMG_20160126_133439.jpg)
+![](https://github.com/itggot-david-karlsson/Restaurang-Tranan/blob/master/img/Mockups/IMG_20160126_133451.jpg)
+![](https://github.com/itggot-david-karlsson/Restaurang-Tranan/blob/master/img/Mockups/IMG_20160126_133503.jpg)
+![](https://github.com/itggot-david-karlsson/Restaurang-Tranan/blob/master/img/Mockups/IMG_20160126_133511.jpg)
+
 
 ## Dokumentering av hur våran mockup följer CRAP och Rule of thirds
 
