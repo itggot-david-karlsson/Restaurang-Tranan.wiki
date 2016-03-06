@@ -63,3 +63,6 @@ Vi ska använda färger som komplementerar varandra och skapar kontrast mellan m
 ### Rule of thirds
 
 Innehållet ska ligga centrerat i den mittersta tredjedelen av sidan.
+
+## Slututvärdering
+
