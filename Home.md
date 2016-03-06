@@ -1,13 +1,13 @@
-# 1. Planering
+# Planering
 
 
-## 1.1. Kundbeskrivning
+## Kundbeskrivning
 
 
 Restaurang Tranan är en lyx-pizzeria-restaurang. Deras pizzor är dyra, har väldigt bra kvalitet och kommer med champagne (vaskning ingår). Restaurangen är välkänd i området men vill öka sin kundkrets utanför området.
 
 
-## 1.2. Målgrupp, personas och scenarios
+## Målgrupp, personas och scenarios
 
 
 ### Målgrupp:
@@ -51,7 +51,7 @@ Gunilla som nyss druckit sitt kaffe på pensionatet startar datorn. Idag går de
 Conan är ute på äventyr i Himalaya när han hör en gammal legend av lokalbefolkningen. Legenden lyder att det ska finnas en legendarisk restaurang på Domedagsberget i Åmål. Rasande över att restaurangen inte finns i telefonkatalogen letar han upp dess internetsida och vill endast få reda på adressen. En sann äventyrare som han är bestämmer han sig för att bli den första som ska inte ska beställa pizzan utan ska åka upp till Domedags berget personligen. 
 
 
-## 1.4 Dokumentering av hur våran mockup följer CRAP och Rule of thirds
+## Dokumentering av hur våran mockup följer CRAP och Rule of thirds
 
 
 ### CRAP
